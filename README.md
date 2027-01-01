@@ -16,7 +16,7 @@ full-stack dev, mostly frontend. I build web stuff that actually works and doesn
 ![top artist](https://wrapped.devmatei.com/badge/devmatei?type=artist&color=c084fc&service=listenbrainz&range=this_year) ![top track](https://wrapped.devmatei.com/badge/devmatei?type=track&color=c084fc&service=listenbrainz&range=this_year) ![top genre](https://wrapped.devmatei.com/badge/devmatei?type=genre&color=c084fc&service=listenbrainz&range=this_year) ![minutes listened](https://wrapped.devmatei.com/badge/devmatei?type=minutes&color=c084fc&service=listenbrainz&range=this_year)
 
 ---
-## 2026 goals
+## 2027 goals
 - get better at backend + infra
 - keep building things people actually use
 - continue improving my homelab
